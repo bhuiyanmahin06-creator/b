@@ -1,0 +1,7 @@
+private_key.pem
+*.private.pem
+node_modules/
+dist/
+src-tauri/target/
+.aistudio/
+b.zip

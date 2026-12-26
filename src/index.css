@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family:
+      'Inter',
+      'Segoe UI',
+      'Noto Sans Bengali',
+      'SolaimanLipi',
+      'Nikosh',
+      system-ui,
+      -apple-system,
+      sans-serif;
+  }
+}
+
+.font-bangla {
+  font-family:
+    'Noto Sans Bengali',
+    'SolaimanLipi',
+    'Nikosh',
+    'Kalpurush',
+    'Inter',
+    sans-serif;
+}
